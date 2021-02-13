@@ -161,7 +161,7 @@ If your setup differs, you need to adapt the specific parts.
      "EMS_REQ_GET_SYS_SPECS"
    ]
    ``` 
-   you can even go further and do `DB_REQ_HISTORY_DATA_DAY` requests to get historical data, which usually do not require high interval polling.
+   you can even go further and do `DB_REQ_HISTORY_DATA_DAY` requests to get historical data, which usually do not require high interval polling, see [Request for historical data](https://github.com/spali/go-rscp/wiki/Example:-Request-for-historical-data) for an example.
 
  * You even more abstract the requests to be reused, i.e. a script for manual charge which can be called by a switch on/off action with the `amount` filled by `data_template` from an `input_number`:
 
