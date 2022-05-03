@@ -72,6 +72,8 @@ If your setup differs, you need to adapt the specific parts.
    e3dc -file ./e3dc.json | jq -cM '{ "result": . }'
    ```
 
+   Ensure it has execution rights `chmod +x /config/packages/e3dc/e3dc.sh`
+
 3. create a command_line sensor holding the all requested values.
 
    `/config/packages/e3dc.yaml`
