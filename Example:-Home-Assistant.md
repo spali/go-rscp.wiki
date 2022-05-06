@@ -45,7 +45,7 @@ If your setup differs, you need to adapt the specific parts.
    [
      "INFO_REQ_TIME",
      "EMS_REQ_BAT_SOC",
-     "EMS_POWER_PV",
+     "EMS_REQ_POWER_PV",
      "EMS_REQ_POWER_ADD",
      "EMS_REQ_POWER_BAT",
      "EMS_REQ_POWER_HOME",
