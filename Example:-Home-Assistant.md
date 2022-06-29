@@ -17,7 +17,7 @@ If your setup differs, you need to adapt the specific parts.
    ```shell
    mkdir -p /config/bin
    cd /config/bin
-   curl -L https://github.com/spali/go-rscp/releases/download/v0.1.1/e3dc_0.1.1_Linux_x86_64.tar.gz | tar -xzf - e3dc           
+   curl -L https://github.com/spali/go-rscp/releases/download/v0.1.2/e3dc_0.1.2_Linux_x86_64.tar.gz | tar -xzf - e3dc           
    ```
 
 2. create a directory for additional files
